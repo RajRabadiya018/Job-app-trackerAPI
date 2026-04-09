@@ -1,0 +1,38 @@
+# Compiled output
+/dist
+/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.production
+.env.staging
+.env.test
+.env.local
+
+# Database
+/job_tracker_data/
+
+# Uploaded files (Job Applications Resumes)
+/uploads/
+!/uploads/.gitkeep
+
+# TypeScript
+*.tsbuildinfo
